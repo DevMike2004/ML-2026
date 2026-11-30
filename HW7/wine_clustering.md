@@ -106,4 +106,8 @@ axes[1].set_ylabel("Scaled value")
 fig.suptitle("Feature distributions: before vs. after scaling", fontsize=14)
 plt.tight_layout()
 plt.show()
+urce ~/.bashrc
+source ~/.bashrc
+source ~/.zshrc
+
 ```
